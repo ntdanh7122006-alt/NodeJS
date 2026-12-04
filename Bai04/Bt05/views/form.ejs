@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container nav">
+        <a href="/" class="logo">BOOKSTORE</a>
+        <span>HỆ THỐNG QUẢN LÝ SÁCH</span>
+    </div>
+</header>
+
+<main class="container main">
+    <div class="heading">
+        <div>
+            <p class="subtitle">QUẢN LÝ THƯ VIỆN</p>
+            <h1><%= title %></h1>
+        </div>
+        <a href="/" class="btn btn-light">← Quay lại</a>
+    </div>
+
+    <form action="<%= action %>" method="POST" class="form-card">
+        <div class="form-group">
+            <label>Mã sách</label>
+            <input
+                type="text"
+                name="id"
+                value="<%= book ? book.id : '' %>"
+                placeholder="Ví dụ: S011"
+                <%= book ? 'readonly' : 'required' %>
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Tên sách</label>
+            <input
+                type="text"
+                name="name"
+                value="<%= book ? book.name : '' %>"
+                placeholder="Nhập tên sách"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Tác giả</label>
+            <input
+                type="text"
+                name="author"
+                value="<%= book ? book.author : '' %>"
+                placeholder="Nhập tên tác giả"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Thể loại</label>
+            <input
+                type="text"
+                name="category"
+                value="<%= book ? book.category : '' %>"
+                placeholder="Nhập thể loại"
+                required
+            >
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Năm xuất bản</label>
+                <input
+                    type="number"
+                    name="year"
+                    min="1"
+                    max="2026"
+                    value="<%= book ? book.year : '' %>"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Số lượng</label>
+                <input
+                    type="number"
+                    name="quantity"
+                    min="0"
+                    value="<%= book ? book.quantity : '' %>"
+                    required
+                >
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">
+            <%= book ? 'Lưu thay đổi' : 'Thêm sách' %>
+        </button>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 - Ứng dụng quản lý sách Node.js MVC</p>
+</footer>
+</body>
+</html>

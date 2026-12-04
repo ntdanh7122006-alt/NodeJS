@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết sách</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="container nav">
+        <a href="/" class="logo">BOOKSTORE</a>
+        <span>HỆ THỐNG QUẢN LÝ SÁCH</span>
+    </div>
+</header>
+
+<main class="container main">
+    <div class="heading">
+        <div>
+            <p class="subtitle">THÔNG TIN SÁCH</p>
+            <h1>Chi tiết sách</h1>
+        </div>
+        <a href="/" class="btn btn-light">← Quay lại</a>
+    </div>
+
+    <div class="detail-card">
+        <div class="book-icon">📚</div>
+        <h2><%= book.name %></h2>
+        <p class="muted">Mã sách: <%= book.id %></p>
+
+        <div class="detail-grid">
+            <div><span>Tác giả</span><strong><%= book.author %></strong></div>
+            <div><span>Thể loại</span><strong><%= book.category %></strong></div>
+            <div><span>Năm xuất bản</span><strong><%= book.year %></strong></div>
+            <div><span>Số lượng</span><strong><%= book.quantity %> quyển</strong></div>
+        </div>
+
+        <div class="detail-actions">
+            <a href="/edit/<%= encodeURIComponent(book.id) %>" class="btn btn-primary">Sửa thông tin</a>
+            <a href="/" class="btn btn-light">Quay về danh sách</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 - Ứng dụng quản lý sách Node.js MVC</p>
+</footer>
+</body>
+</html>
