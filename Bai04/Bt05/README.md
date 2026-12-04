@@ -154,7 +154,7 @@ Website: https://render.com/
 
 **Link ứng dụng:** [Chưa triển khai – sẽ cập nhật sau khi Deploy thành công.](https://bt05-quan-ly-sach.onrender.com)
 
-**Link GitHub:** Chưa cập nhật.
+**Link GitHub:** [Chưa cập nhật.](https://github.com/ntdanh7122006-alt/NodeJS/tree/main/Bai04/Bt05)
 
 ## 4. Kết quả triển khai
 
