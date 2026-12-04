@@ -152,7 +152,7 @@ Website: https://render.com/
 
 ## 3. Link ứng dụng sau khi triển khai
 
-**Link ứng dụng:** Chưa triển khai – sẽ cập nhật sau khi Deploy thành công.
+**Link ứng dụng:** [Chưa triển khai – sẽ cập nhật sau khi Deploy thành công.](https://bt05-quan-ly-sach.onrender.com)
 
 **Link GitHub:** Chưa cập nhật.
 
